@@ -261,12 +261,12 @@ Didistribusikan di bawah lisensi [MIT](LICENSE).
 
 <!-- AUTO-UPDATE:START -->
 **⏰ Diperbarui pada:**
-- **WIB:** Senin, 21 Desember 2026 12:19:15 WIB
-- **WITA:** Senin, 21 Desember 2026 13:19:15 WITA
-- **WIT:** Senin, 21 Desember 2026 14:19:15 WIT
+- **WIB:** Senin, 21 Desember 2026 21:56:02 WIB
+- **WITA:** Senin, 21 Desember 2026 22:56:02 WITA
+- **WIT:** Senin, 21 Desember 2026 23:56:02 WIT
 
 **💡 Kutipan Inspiratif:**
-> *"Debugging is twice as hard as writing the code in the first place."* — Brian Kernighan
+> *"Controlling complexity is the essence of computer programming."* — Brian Kernighan
 
 🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
 <!-- AUTO-UPDATE:END -->
